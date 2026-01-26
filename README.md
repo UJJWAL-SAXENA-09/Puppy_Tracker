@@ -21,7 +21,7 @@ By consolidating all this information into one app, PuppyTracker makes it easier
 - **Vaccination Records**: Keep a detailed record of your puppy's vaccinations and get reminders for upcoming shots.
 - **CRUD Operations**: Perform all necessary Create, Read, Update, and Delete operations for managing your puppies' information.
 
-## CRUD Operations
+## CRUD operations
 
 ### Create
 - Add new puppies with their details and a profile picture.
