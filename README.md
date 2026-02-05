@@ -44,3 +44,7 @@ By consolidating all this information into one app, PuppyTracker makes it easier
 ---
 
 By leveraging PuppyTracker, pet owners can ensure they are providing the best care for their puppies, keeping them healthy and happy as they grow.
+
+## Repository guide
+
+- Open [PuppyTracker.xcodeproj](PuppyTracker.xcodeproj/) to inspect the iOS project in Xcode.
