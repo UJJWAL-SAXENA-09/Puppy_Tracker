@@ -48,3 +48,4 @@ By leveraging PuppyTracker, pet owners can ensure they are providing the best ca
 ## Repository guide
 
 - Open [PuppyTracker.xcodeproj](PuppyTracker.xcodeproj/) to inspect the iOS project in Xcode.
+- The puppy model is in [Puppy.swift](PuppyTracker/Models/Puppy.swift).
