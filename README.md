@@ -19,7 +19,7 @@ By consolidating all this information into one app, PuppyTracker makes it easier
 - **Add a puppy**: Easily add new puppies to your dashboard by entering their details and uploading a photo.
 - **Daily meal tracking**: Log and monitor your puppy's daily meals to ensure they are eating properly.
 - **Vaccination records**: Keep a detailed record of your puppy's vaccinations and get reminders for upcoming shots.
-- **CRUD Operations**: Perform all necessary Create, Read, Update, and Delete operations for managing your puppies' information.
+- **CRUD operations**: Perform all necessary Create, Read, Update, and Delete operations for managing your puppies' information.
 
 ## CRUD operations
 
