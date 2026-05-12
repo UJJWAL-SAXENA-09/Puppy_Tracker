@@ -50,3 +50,4 @@ By leveraging PuppyTracker, pet owners can ensure they are providing the best ca
 - Open [PuppyTracker.xcodeproj](PuppyTracker.xcodeproj/) to inspect the iOS project in Xcode.
 - The puppy model is in [Puppy.swift](PuppyTracker/Models/Puppy.swift).
 - The list controller is in [PuppyTableViewController.swift](PuppyTracker/PuppyTableViewController.swift).
+- The main interface is defined in [Main.storyboard](PuppyTracker/Base.lproj/Main.storyboard).
