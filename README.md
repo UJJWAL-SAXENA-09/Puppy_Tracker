@@ -51,3 +51,4 @@ By leveraging PuppyTracker, pet owners can ensure they are providing the best ca
 - The puppy model is in [Puppy.swift](PuppyTracker/Models/Puppy.swift).
 - The list controller is in [PuppyTableViewController.swift](PuppyTracker/PuppyTableViewController.swift).
 - The main interface is defined in [Main.storyboard](PuppyTracker/Base.lproj/Main.storyboard).
+- App icons and sample images live in [Assets.xcassets](PuppyTracker/Assets.xcassets/).
