@@ -24,6 +24,7 @@ By consolidating all this information into one app, PuppyTracker makes it easier
 ## CRUD operations
 
 ### Create
+
 - Add new puppies with their details and a profile picture.
 - Log new meal entries and vaccination records.
 
